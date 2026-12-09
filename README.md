@@ -1,2 +1,1 @@
-# Student--record-management-system
- student record management system 
+# Student--record-management-
